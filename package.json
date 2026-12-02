@@ -1,0 +1,48 @@
+{
+  "name": "excalidraw-diagram",
+  "version": "0.1.0",
+  "description": "Agent skill for generating hand-drawn Excalidraw diagrams as editable .excalidraw JSON, with image export guidance.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "excalidraw-diagram": "./bin/excalidraw-diagram.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "public",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --check bin/excalidraw-diagram.js && node --check src/cli.js && node --check src/targets.js && node --check src/utils.js && node --check src/commands/install.js && node --check src/commands/list.js && node --check src/commands/path.js && node scripts/validate.js",
+    "validate": "node scripts/validate.js"
+  },
+  "keywords": [
+    "excalidraw",
+    "diagram",
+    "skill",
+    "agent-skills",
+    "opencode",
+    "claude",
+    "codex",
+    "antigravity",
+    "cursor",
+    "windsurf",
+    "copilot",
+    "flowchart",
+    "architecture"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/excalidraw/excalidraw-diagram-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/excalidraw/excalidraw-diagram-skill/issues"
+  },
+  "homepage": "https://github.com/excalidraw/excalidraw-diagram-skill#readme"
+}

@@ -1,0 +1,17 @@
+.git/
+.github/
+.agents/
+referance/
+session-*.md
+*.log
+*.tgz
+.env
+.env.*
+coverage/
+.tmp/
+.temp/
+.idea/
+.vscode/
+scripts/
+tests/
+test/
