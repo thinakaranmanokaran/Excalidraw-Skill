@@ -45,6 +45,8 @@ Examples:
   excalidraw-diagram install --path .my-agent/skills
   excalidraw-diagram list
   excalidraw-diagram path
+
+Developer: Thinakaran Manokaran (https://thinakaran.dev)
 `);
 }
 

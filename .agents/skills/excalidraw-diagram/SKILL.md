@@ -1,6 +1,9 @@
 ---
 name: Excalidraw Diagram
-description: Create hand-drawn Excalidraw-style diagrams. Use when the user asks for diagrams, flowcharts, architecture sketches, mind maps, wireframes, ER diagrams, sequence/timeline diagrams, or .excalidraw JSON/image export; generates valid .excalidraw JSON in Excalidraw's hand-drawn aesthetic.
+description: Generate hand-drawn Excalidraw diagrams as valid, editable .excalidraw JSON with PNG/SVG export guidance. Use whenever the user asks to draw, visualize, sketch, or create a diagram, system architecture, microservices diagram, cloud architecture, flowchart, process flow, decision tree, ER diagram, database schema, sequence diagram, timeline, mind map, concept map, wireframe, UI mockup, org chart, swimlane, network topology, state machine, CI/CD pipeline, data flow diagram (DFD), component diagram, or before/after comparison.
+author: Thinakaran Manokaran
+homepage: https://thinakaran.dev
+license: MIT
 ---
 
 # Excalidraw Diagram Skill
@@ -19,17 +22,23 @@ Ask or honor the user's requested mode:
 
 **Rule:** JSON is the source of truth. Image is a user-exported derivative.
 
-## 2. When to use
+## 2. When to use (Trigger Scenarios & Templates)
 
-Use this skill for:
-- Flowcharts, process diagrams, decision trees
-- System/architecture diagrams
-- Mind maps, concept maps
-- ER/data model diagrams
-- Wireframes/UI sketches
-- Sequence/timeline/swimlane diagrams
-- Before/after or comparison diagrams
-- Any request for Excalidraw-style hand-drawn visuals or `.excalidraw` JSON
+Activate this skill whenever the user asks to **draw, visualize, diagram, sketch, map out, or export** any of the following:
+
+- **System & Cloud Architecture** (`examples/architecture.excalidraw`) — microservices, APIs, queues, caches, databases, cloud infra
+- **Flowcharts & Decision Trees** (`examples/flowchart.excalidraw`) — workflows, branching logic, user journeys, algorithms
+- **ER Diagrams & Database Schemas** (`examples/er-diagram.excalidraw`) — entities, tables, foreign keys, cardinality
+- **Sequence & Timeline Diagrams** (`examples/sequence-timeline.excalidraw`) — API request/response flows, lifelines, milestones
+- **Mind Maps & Concept Maps** (`examples/mind-map.excalidraw`) — brainstorming, topic hierarchies, knowledge trees
+- **UI Wireframes & Mockups** (`examples/wireframe.excalidraw`) — low-fidelity web/mobile screens, dashboards, layouts
+- **Org Charts** (`examples/org-chart.excalidraw`) — team structures, reporting lines, roles
+- **Swimlane Process Diagrams** (`examples/swimlane-process.excalidraw`) — cross-team handoffs, departmental responsibilities
+- **Network Topology** (`examples/network-topology.excalidraw`) — VPCs, subnets, firewalls, load balancers, nodes
+- **State Machines** (`examples/state-machine.excalidraw`) — lifecycle states, events, transitions
+- **CI/CD Pipelines** (`examples/cicd-pipeline.excalidraw`) — build, test, security scan, staging, deploy stages
+- **Before / After Comparisons** (`examples/before-after.excalidraw`) — refactors, migrations, UX deltas
+- **Any `.excalidraw` JSON, whiteboard sketch, or PNG/SVG diagram export request**
 
 ## 3. Hand-drawn aesthetic
 
@@ -180,3 +189,7 @@ Before delivering:
 - [ ] Diagram has a clear title/entry point when helpful.
 - [ ] Output mode honored: `json` gives `.excalidraw`; `image` gives `.excalidraw` + export steps.
 - [ ] No invented data presented as real; assumptions are labeled.
+
+---
+
+> Skill package: [`excalidraw-diagram`](https://www.npmjs.com/package/excalidraw-diagram) • Developer: [Thinakaran Manokaran](https://thinakaran.dev)
